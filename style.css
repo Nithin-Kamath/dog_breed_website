@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: rgb(236, 236, 236);
+}
+
+.searchIcon {
+    background-image: url('search.webp');
+    height: 5vh;
+    width: 5vw;
+    background-color: white;
+    background-size: 20px;
+    background-repeat: no-repeat;
+    background-position: 4px 4px;
+    position: relative;
+    left: 2rem;
+    z-index: -1;
+    border-radius: 10px;
+}
+
+#search {
+    border-radius: 7px;
+    padding: 0.4rem;
+    width: 30vw;
+    border: none;
+
+
+}
+
+
+.dropdown a {
+    display: block;
+    background-color: white;
+    width: 30vw;
+    padding: 0.5rem;
+
+}
+
+.dropdown a:hover {
+    border: 2px solid black;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+
+}
+
+.title {
+    padding: 1rem;
+}
+
+.title h2 {
+    margin-bottom: 0.5rem;
+}
+
+.card {
+    width: 17vw;
+    background-color: white;
+    margin: auto;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+    gap: 1rem;
+    border-radius: 10px;
+    padding-bottom: 1rem;
+
+}
+
+.card img {
+    height: 40vh;
+    width: 100%;
+    margin: auto;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.dogs-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.icon {
+    background-color: white;
+    height: 100%;
+    border-radius: 50%;
+
+}
+
+.icon .logo {
+    width: 3vw;
+    border-radius: 50%;
+
+}
+
+.sb-header {
+    display: flex;
+    align-items: center;
+}
+
+.sub {
+    display: none;
+}
+
+.filterName {
+    width: 10vw;
+    margin-left: 0.5rem;
+    border-radius: 10px;
+}
+
+#backBtn {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    border: 1px solid rgb(224, 224, 224);
+    background-color: white;
+    color: rgb(182, 182, 182);
+
+
+}
+
+
+
+@media screen and (max-width:426px) {
+    .dogs-details {
+        grid-template-columns: 1fr;
+
+    }
+
+    .card {
+        width: 60dvw;
+    }
+
+    .icon {
+        margin: 0.4rem;
+    }
+
+    .icon .logo{
+        width: 7dvw;
+        overflow: hidden;
+
+
+    }
+
+    #search {
+        width: 60dvw;
+    }
+}
+#loadMore{
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    border:1px solid gray;
+    background-color: white;
+}
+#loadMore:hover{
+    cursor: pointer;
+}
+.loadMore-cont{
+    display: flex;
+    justify-content: center;
+    margin-top:1rem;
+    margin-bottom:1rem;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    padding: 2rem;
+}
+.menu{
+    width:1.5rem;
+    display: none;
+}
+nav{
+    padding:1.5rem 0rem;
+}
+@media screen and (max-width:426px) {
+    .menu{
+        display: block;
+        position: absolute;
+        top:20px;
+        right: 20px;
+    }
+    nav a{
+        display: none;
+    }
+    nav a.active{
+        display: block;
+        height: 3vh;
+    }
+}
